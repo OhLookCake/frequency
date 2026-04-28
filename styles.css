@@ -1,19 +1,19 @@
 :root {
   --bg: #2a2a30;
   --surface: #363640;
-  --accent: #e07850;
+  --accent: #f0a080;
   --text: #eee;
   --text-dim: #888;
   --gold: #f5c518;
-  --teal: #7b8cde;
+  --teal: #a8b8f0;
   --needle: white;
   --needle-glow: rgba(255,255,255,0.4);
   --tick: rgba(255,255,255,0.15);
   --tick-major: rgba(255,255,255,0.2);
   --track-border: rgba(255,255,255,0.1);
   --card-border: rgba(255,255,255,0.08);
-  --card-left-bg: #4d2e22;
-  --card-right-bg: #272d4d;
+  --card-left-bg: #6b3020;
+  --card-right-bg: #2a3368;
   --btn-bg: rgba(255,255,255,0.12);
   --btn-bg-dim: rgba(255,255,255,0.08);
 }
@@ -21,19 +21,19 @@
 [data-theme="light"] {
   --bg: #f0f0f4;
   --surface: #ffffff;
-  --accent: #c0603a;
+  --accent: #7a3018;
   --text: #1a1a2e;
   --text-dim: #6b6b80;
   --gold: #e0a800;
-  --teal: #5060b8;
+  --teal: #2e3878;
   --needle: #1a1a2e;
   --needle-glow: rgba(0,0,0,0.2);
   --tick: rgba(0,0,0,0.1);
   --tick-major: rgba(0,0,0,0.15);
   --track-border: rgba(0,0,0,0.12);
   --card-border: rgba(0,0,0,0.08);
-  --card-left-bg: #f5dcd0;
-  --card-right-bg: #d4d8f0;
+  --card-left-bg: #e8a888;
+  --card-right-bg: #a8b0e0;
   --btn-bg: rgba(0,0,0,0.07);
   --btn-bg-dim: rgba(0,0,0,0.05);
 }
@@ -250,6 +250,37 @@ body {
 .btn-new {
   background: var(--btn-bg-dim);
   color: var(--text);
+}
+
+.theme-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.theme-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--track-border);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.theme-btn:hover {
+  color: var(--text);
+  border-color: var(--text-dim);
+}
+
+.theme-btn.active {
+  background: var(--btn-bg);
+  color: var(--text);
+  border-color: var(--text-dim);
 }
 
 .theme-toggle {

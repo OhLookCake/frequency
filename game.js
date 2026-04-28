@@ -1,5 +1,6 @@
 const BAND = 5;
 
+let currentTheme = 'standard';
 let targetPct = 50;
 let needlePct = 50;
 let revealed = false;
@@ -8,8 +9,9 @@ let isDragging = false;
 
 function init() {
   drawTicks();
-  newRound();
   setupDrag();
+  setupThemeSelector();
+  newRound();
 }
 
 function drawTicks() {
@@ -81,13 +83,26 @@ function setupDrag() {
 }
 
 function pickCard() {
-  if (usedCards.length >= SPECTRUMS.length) usedCards = [];
+  const deck = THEMES[currentTheme];
+  if (usedCards.length >= deck.length) usedCards = [];
   let idx;
   do {
-    idx = Math.floor(Math.random() * SPECTRUMS.length);
+    idx = Math.floor(Math.random() * deck.length);
   } while (usedCards.includes(idx));
   usedCards.push(idx);
-  return SPECTRUMS[idx];
+  return deck[idx];
+}
+
+function setupThemeSelector() {
+  document.querySelectorAll('.theme-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentTheme = btn.dataset.theme;
+      usedCards = [];
+      document.querySelectorAll('.theme-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      newRound();
+    });
+  });
 }
 
 function newRound() {
