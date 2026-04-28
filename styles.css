@@ -1,7 +1,7 @@
 :root {
   --bg: #2a2a30;
   --surface: #363640;
-  --accent: #f0a080;
+  --accent: #ff7043;
   --text: #eee;
   --text-dim: #888;
   --gold: #f5c518;
@@ -12,7 +12,7 @@
   --tick-major: rgba(255,255,255,0.2);
   --track-border: rgba(255,255,255,0.1);
   --card-border: rgba(255,255,255,0.08);
-  --card-left-bg: #6b3020;
+  --card-left-bg: #7a2e15;
   --card-right-bg: #2a3368;
   --btn-bg: rgba(255,255,255,0.12);
   --btn-bg-dim: rgba(255,255,255,0.08);
@@ -21,7 +21,7 @@
 [data-theme="light"] {
   --bg: #f0f0f4;
   --surface: #ffffff;
-  --accent: #7a3018;
+  --accent: #d04a1a;
   --text: #1a1a2e;
   --text-dim: #6b6b80;
   --gold: #e0a800;
